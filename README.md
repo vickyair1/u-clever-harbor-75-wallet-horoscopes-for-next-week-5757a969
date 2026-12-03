@@ -4,15 +4,17 @@
 
 # Wallet Horoscopes for Next Week
 
-Entry for the [make.fun bounty](https://make.fun/bounty/u-clever-harbor-75-wallet-horoscopes-for-next-week-5757a969): a single judged text, 110 characters, 17 words.
+Entry for the [make.fun bounty](https://make.fun/bounty/u-clever-harbor-75-wallet-horoscopes-for-next-week-5757a969): a one-line horoscope for a crypto wallet's week ahead. The entry is 110 characters, 17 words.
 
 The entry, exactly as the program writes it:
 
 > Aquarius wallet: your coin pumps $212 while you shower, returns it before the towel. Lucky number: waterproof.
 
-How it runs: `main.py` stores that text in `/output/entry.txt` (UTF-8, no trailing newline) and echoes it to stdout. Output is fixed, so every run produces identical bytes.
+Aquarius is the water-bearer, so the week's one pump arrives in the shower and is gone before the towel — the small hope and the small loss in a single scene, and the lucky number is not a number at all.
 
-## Run it
+## How it runs
+
+`main.py` checks the gate (1-140 characters, at most 20 words, one ASCII line), writes the text to `/output/entry.txt` as UTF-8 with no trailing newline, and echoes it to stdout. The text is fixed, so every run produces identical bytes.
 
 ```sh
 python3 main.py
